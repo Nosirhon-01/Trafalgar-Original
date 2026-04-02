@@ -325,3 +325,119 @@ footer {
     width: 100%;
     max-width: 500px;
 }
+
+
+
+/* ===================== */
+/* 📱 TELEFON (RESPONSIVE) */
+/* ===================== */
+@media (max-width: 480px) {
+
+  .container {
+    padding: 0 15px;
+  }
+
+  /* NAVBAR */
+  .nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav a {
+    margin-left: 0;
+    margin-right: 15px;
+  }
+
+  /* HERO */
+  .hero {
+    padding: 50px 0;
+  }
+
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 28px;
+  }
+
+  .hero-text p {
+    font-size: 14px;
+    max-width: 100%;
+  }
+
+  /* SERVICES */
+  .services {
+    padding: 60px 0;
+  }
+
+  .section-header h2 {
+    font-size: 26px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr; /* 1 ta ustun */
+  }
+
+  /* PROVIDERS */
+  .providers-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .providers-text h2 {
+    font-size: 26px;
+  }
+
+  /* APPS */
+  .apps-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .apps-text h2 {
+    font-size: 26px;
+  }
+
+  /* TESTIMONIAL */
+  .testimonial-card {
+    padding: 25px;
+  }
+
+  .quote {
+    font-size: 14px;
+  }
+
+  /* ARTICLES */
+  .articles {
+    padding: 60px 0;
+  }
+
+  .articles-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* FOOTER */
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  /* BUTTON */
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+  }
+
+  /* IMAGE */
+  img {
+    width: 100%;
+    height: auto;
+  }
+}
